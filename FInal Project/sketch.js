@@ -43,7 +43,7 @@ function setup() {
     classifier = ml5.imageClassifier('MobileNet', modelReady);
     // a button to perform the guess
     let guessButton = createButton('make a guess');
-    guessButton.position(220, 40);
+    guessButton.position(10, 70);
     guessButton.mousePressed(makeGuess);
 }
 
